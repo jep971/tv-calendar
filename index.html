@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+d<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -13,15 +13,23 @@
       overflow: hidden;
       background: #0b1120;
     }
+    .viewport-fit {
+      width: 1920px;
+      height: 1080px;
+      transform: scale(0.6667);
+      transform-origin: top left;
+    }
     iframe {
       border: none;
-      width: 100%;
-      height: 100%;
+      width: 1920px;
+      height: 1080px;
       display: block;
     }
   </style>
 </head>
 <body>
-  <iframe scrolling="auto" src="https://script.google.com/macros/s/AKfycbxC2sD-76dgBzTSMtUdxr5bvVJ29ec2xsbkhQzmUyLPVDFBBItt8DZ5LC-4ek8mbYjCqw/exec"></iframe>
+  <div class="viewport-fit">
+    <iframe scrolling="no" src="https://script.google.com/macros/s/AKfycbxC2sD-76dgBzTSMtUdxr5bvVJ29ec2xsbkhQzmUyLPVDFBBItt8DZ5LC-4ek8mbYjCqw/exec?tv=1"></iframe>
+  </div>
 </body>
 </html>
